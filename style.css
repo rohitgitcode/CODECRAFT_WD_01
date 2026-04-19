@@ -1,0 +1,90 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navigation Bar */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: transparent;
+  transition: background-color 0.3s ease;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 1rem;
+}
+
+nav ul li {
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: yellow;
+  transform: scale(1.1);
+}
+
+/* Scrolled navbar */
+nav.scrolled {
+  background-color: #333;
+}
+
+/* Sections */
+.section {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: #333;
+  padding: 20px;
+}
+
+#home {
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  color: white;
+}
+
+#about {
+  background: #f4f4f4;
+}
+
+#services {
+  background: #ddd;
+}
+
+#contact {
+  background: #bbb;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background: #333;
+  }
+
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  nav ul li a {
+    color: white;
+  }
+}
